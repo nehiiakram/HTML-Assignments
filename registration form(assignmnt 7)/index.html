@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register New Student</title>
+</head>
+   <body style="background-color: #8DBCC7;">
+         <h1><u>Register New Student</u></h1><br>
+         <center><h2 style="text-align:center;"><b>STUDENT INFORMATION  SYSTEM</b></h2></center>
+         <center><h2 style="color: #E50046;"><b>STUDENT BASIC INFORMATIONS</b></h2></center>
+         <form action="thankyou.html" method="GET">
+         <table align="center" cellpadding="10">
+            <!-- Select Your Country -->
+     <tr>
+        <td>Select Your Country</td>
+        <td><select name="Country">
+        <option value="" disabled selected>Click here</option>    
+        <option value="Pak">Pakistan</option>
+        <option value="Tur">Turkey</option>
+        <option value="Suadi">Suadia Arab</option>
+        </select></td>
+        <!-- Select Your City -->
+        <td>Select Your City</td>
+        <td> 
+      <select name="city">
+        <option value="" disabled selected>Click here</option>
+       <option value="khi">Karachi</option>
+       <option value="hyd">Hyderabad</option>
+       <option value="lhr">Lahore</option>
+       <option value="mul">Multan</option>
+       <option value="swt">Sawat</option>
+       </select></td></tr>
+   <tr>
+         <!-- FullName -->
+       <td><label for="FullName">FullName</label></td>
+       <td><input type="text" name="fullname" id="FullName" size="40" placeholder="fullname" required></td>
+      <!-- FatherName -->
+       <td><label for="FatherName">FatherName</label></td>
+       <td><input type="text" name="fathername" id="FatherName" size="40"  placeholder="fathername" required></td>
+       </tr>
+       <tr>
+        <!-- Email -->
+        <td><label for="email">Email</label></td>
+        <td><input type="email" name="email"  id="email" size="40"  placeholder="Email"required></td>
+        <!-- Phone -->
+        <td><label for="number">Phone</label></td>
+        <td><input type="number" name="Phone" id="number" placeholder="Phone" required></td>
+       </tr>
+          <!-- CNIC -->
+       <tr>
+        <td>CNIC</td>
+        <td><input type="number" name="cnic" placeholder="CNIC" required></td>
+        <td>Father's CNIC(Optional)</td>
+        <!-- Father's CNIC(Optional) -->
+        <td><input type="number"  name="cnic" placeholder="Father's CNIC(Optional)"></td>
+       </tr> 
+       <!-- Date Of Birth -->
+       <tr>
+        <td>Date Of Birth</td>
+        <td><input type="date" required></td>
+        <!-- Gender -->
+        <td>Gender</td>
+        <td><select name="Gender"required>
+        <option value="" disabled selected>Click here</option>
+        <option value="Male">Male</option>
+        <option value="Female">Female</option>
+        <option value="Other">Other</option>
+        </select></td>
+       </tr>
+       <!-- Address -->
+       <tr>
+        <td><label for="address">Address</label></td>
+        <td><input type="text" name="address" id="address" size="40" placeholder="address"required></td>
+       </tr>
+       <!-- Qualification -->
+       <tr>
+        <td><label for="qualification"> Qualification</label></td>
+        <td><input type="text" name="qualification" id=" qualification" size="40" placeholder="qualification"required></td>
+       </tr>
+       <!-- Upload File -->
+      <tr>
+        <td>Upload File</td>
+        <td> <input type="file" name="Upload"></td>
+      </tr>
+      <!-- submit -->
+    <tr>
+  <td colspan="4" align="right">
+    <input type="submit" value="Submit" style="background-color: #4CAF50; color: white; 
+    padding: 8px 16px;">
+  </td>
+  </tr> 
+    </table>
+  </form>
+</body>
+</html>
